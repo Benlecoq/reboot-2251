@@ -1,0 +1,10 @@
+#ML
+scikit-learn
+
+#API
+fastapi
+uvicorn
+requests
+
+#FRONT
+streamlit
